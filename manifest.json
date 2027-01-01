@@ -1,0 +1,9 @@
+{
+  "id": "my-bookshelf",
+  "name": "My Bookshelf",
+  "version": "0.1.0",
+  "minAppVersion": "1.6.6",
+  "description": "Track the books you read on a wooden bookshelf. Each book is a note with a cover, details and your full review.",
+  "author": "Josh Anderson",
+  "isDesktopOnly": false
+}
